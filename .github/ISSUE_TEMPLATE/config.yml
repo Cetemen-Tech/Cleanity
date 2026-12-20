@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Help
+    url: https://cleanitymac.com/help/
+    about: How each tool works, permissions and common questions. Start here.
+  - name: Licenses, purchases and refunds
+    url: https://cleanitymac.com/contact/
+    about: Contact us privately. Please do not post license keys or order numbers in public issues.
